@@ -41,6 +41,14 @@ flowchart LR
 
 ---
 
+## 🎙️ Featured Project: [VANI (वाणी)](./VANI-Project)
+
+**Voice-Assisted Native-language Instructor** — A full-stack, real-time voice AI tutor that teaches English to Hindi speakers using Hinglish scaffolding, live notes, and interactive 3D flashcards.
+
+👉 **Explore the full documentation & setup:** [`VANI-Project/README.md`](./VANI-Project/README.md)
+
+---
+
 ## 📂 Project Overview ([`chap-01/`](./chap-01))
 
 | Script | Model / Service | Description |
