@@ -1,5 +1,7 @@
 # 🇮🇳 Sarvam AI & Live Voice Agent
 
+**Vani** is a Hindi-English voice tutor by Anuj Patel built with LiveKit and Sarvam AI. [Watch the demo and explore the pipeline](https://www.byanujpatel.online/projects/vani/) · [Discuss a voice agent](https://www.byanujpatel.online/voice-ai-agents/)
+
 A hands-on repository exploring **Sarvam AI** APIs and **LiveKit** voice agents for Indian languages, including LLMs, translation, Text-to-Speech (TTS), streaming audio, and real-time conversational agents.
 
 ---
