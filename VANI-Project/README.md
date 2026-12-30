@@ -1,5 +1,7 @@
 # 🎙️ VANI — Voice-Assisted Native-language Instructor
 
+**Vani** is a Hindi-English voice tutor by Anuj Patel built with LiveKit and Sarvam AI. [Watch the demo and explore the pipeline](https://www.byanujpatel.online/projects/vani/) · [Discuss a voice agent](https://www.byanujpatel.online/voice-ai-agents/)
+
 > **वाणी (VANI)** — An intelligent, real-time voice AI tutor that teaches **English to Hindi speakers** through scaffolded bilingual conversation (Hinglish), real-time vocabulary note extraction, and interactive 3D flashcards — powered entirely by **Sarvam AI** and **LiveKit Agents**.
 
 ---
